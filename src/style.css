@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  overflow: auto;
+  background: #f8fafc;
+}
+
+#app {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-width: max-content;
+  padding: 32px;
+}
+
+#app svg {
+  display: block;
+  max-width: none;
+}
